@@ -28,36 +28,36 @@ Please refer to the Following Apple Support Page for information on how to conne
 * https://support.apple.com/guide/mac-help/connect-a-bluetooth-device-blth1004/mac[Connect a Bluetooth device with your Mac]
 * https://support.apple.com/guide/mac-help/turn-bluetooth-on-or-off-blth1008/mac[Turn Bluetooth on or off on Mac]
 
-=== InputExcを起動してアプリとゲームパッドを割り当てる
+=== Assign a gamepad to Application
 
-Bluetooth接続のゲームパッドをMac側に認識させることができたら、InputExcを起動します。 +
-InputExcを起動しただけの状態では、以下の画面の様に何も選択されていない状態になっています。
+Start **InputExc** with the Bluetooth-connected gamepad recognized by the Mac. +
+When **InputExc** is just started, nothing is selected as on the following screen.
 
 image::https://github.com/MizunagiKB/InputExc/blob/master/doc/res/inputexc_launch.png[usage,width=240]
 
-この画面では以下の二つの設定を行います。
+On this screen, the following two settings are made.
 
-* InputExcを使用したいアプリケーションの選択
-* Bluetooth接続のゲームパッドを選択
+* Choosing the application you want to use
+* Select a Bluetooth-connected gamepad
 
-==== InputExcを使用したいアプリケーションの選択
+==== Choosing the application you want to use
 
-上段のリストから使用するアプリケーションを選択します。
+Select the application that you want to use from the list at the top.
 
-例えば *ArtRage Vitae* をゲームパッドで制御したい場合は、一覧からArtRage Vitaeを選択します。
+For example, if you want to control *ArtRage Vitae* on a gamepad, select ArtRage Vitae from the list.
 
-> この一覧は対象となるアプリケーションが起動していないと表示されません。 +
-> もしアプリが起動しているのに一覧にない場合は、Reloadボタンを押してから再度確認してみてください。
+> This list does not appear undesies the target application. +
+> If the app is running but not listed, press the Reload button and check again.
 
-==== Bluetooth接続のゲームパッドを選択
+==== Select a Bluetooth-connected gamepad
 
-下段のリストから利用するゲームパッドを選択します。
+Select the gamepad you want to use from the list at the bottom.
 
-選択が完了すると画面が切り替わります。
+When the selection is complete, the screen switches.
 
-==== 対応しているゲームパッドについて
+==== About supported gamepads
 
-現在対応しているゲームパッドは以下のものとなります。
+Currently supported gamepads are:
 
 * TABMATE
 * Joy-Con (L)
@@ -65,53 +65,53 @@ image::https://github.com/MizunagiKB/InputExc/blob/master/doc/res/inputexc_launc
 * DUALSHOCK 4 Wireless Controller
 * Xbox Wireless Controller
 
-=== 基本画面の説明
+=== Description of the basic screen
 
-ゲームパッドを選択すると以下の様な画面に切り替わります。
+When you select the gamepad, it switches to the following screen.
 
 image::https://github.com/MizunagiKB/InputExc/blob/master/doc/res/inputexc_use.png[usage,width=240]
 
-この画面は、状態確認と動作設定を兼ねた画面となっています。
+This screen is a screen that combines status check and operation setting.
 
-ゲームパッドによっては複数のモードを切り替えられるものがあり、その場合はタブが複数表示されます。
+Some gamepads allow you to switch between multiple modes, in which case multiple tabs are displayed.
 
-例えば、TABMATEであればクリップボタンを押すことで、 Red, Blue, Red blink, Blue blinkという四種類のモードを切り替えることができる様になっており、それにあわせた設定を個別に割り当てることができます。
+For example, tabmate can switch between four modes, Red, Blue, Red blink, and Blue blink, by pressing the clip button, and you can assign settings accordingly individually.
 
 [cols="1,5"]
 .ボタン設定
 |=======
-|名称
-|ゲームパッドのボタン名称。
+|Item
+|Button name
 
 ^|⇧
-|shiftキーを押しながらの動作を指定する場合はチェックを有効にします。
+|Enable checking to specify what to do while holding shift.
 ^|⌃
-|controlキーを押しながらの動作を指定する場合はチェックを有効にします。
+|Enable checking to specify what to do while holding control.
 ^|⌥
-|optionキーを押しながらの動作を指定する場合はチェックを有効にします。
+|Enable checking to specify what to do while holding option.
 ^|⌘
-|commandキーを押しながらの動作を指定する場合はチェックを有効にします。
+|Enable checking to specify what to do while holding command.
 ^|post
-|postToPidをpostとして送信する場合はチェックを有効にします。 +
-一部のアプリではうまくボタンが認識されない場合があります。 +
-その場合はチェックを有効にすると改善される場合があります。
+|Enable checking if you want to send postToPid as post. +
+Some apps may not recognize the button well. +
+In that case, enabling the check may improve it.
 ^|入力内容
-|ボタンを押した時のキーボード入力を文字を指定してください。 +
-アルファベット小文字による指定をします。 +
-EnterやEscといった文字以外のキーボード入力の場合は、特別に用意された文字を設定します。
+|Please specify the keyboard input when the button is pressed. +
+Specifies by lowercase letters. +
+For keyboard input other than characters such as Enter or Esc, set a special character.
 |=======
 
-==== 特殊な文字
+==== Special characters
 
 * RETURN, TAB, SPACE, DELETE, ESCAPE, END
 * F1, F2, F3, F4, F5, F6, F7, F8, F9, F10, F11, F12
 * HELP, HOME, PGUP, PGDN
 * LEFT, RIGHT, DOWN, UP
 
-設定が完了したら、Device Openボタンを押すことで利用可能になり、Device Closeボタンを押すことで解除されます。
+Once set up, it will be available by pressing the Device Open button and released by pressing the Device Close button.
 
-==== 保存方法と保存場所
+==== How and where to save
 
-設定が正しく動作しているのであれば、Saveボタンを押すことで次回起動時に現在の設定内容が復元されます。
+If the settings are working correctly, pressing the Save button restores the current settings the next time you start them.
 
-設定内容は __~/.InputExc/configure.json__ に保存されます。
+The settings are __~/. It is configure.json__ inputExc/configure.json__.
