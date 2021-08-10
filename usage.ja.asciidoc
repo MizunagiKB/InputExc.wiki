@@ -10,7 +10,9 @@ InputExcはBluetooth接続されたゲームパッドを使って、任意のア
 
 === ゲームパッドを認識させる
 
-InputExcを使う前に、Bluetooth接続のゲームパッドをMac側に認識させる必要があります。
+InputExcを使うには、まずはじめにBluetooth接続のゲームパッドをMac側に認識させる必要があります。
+
+Bluetooth接続の方法については以下のAppleサポートページを参考にしてみてください。
 
 - https://support.apple.com/ja-jp/guide/mac-help/blth1004/mac[BluetoothデバイスをMacに接続する]
 - https://support.apple.com/ja-jp/guide/mac-help/blth1008/mac[MacでBluetoothのオン/オフを切り替える]
