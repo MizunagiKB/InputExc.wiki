@@ -7,7 +7,7 @@ toc::[]
 
 [NOTE]
 ====
-aasdfadsfdsfsdf
+This document is a machine translation.
 ====
 
 == About InputExc
