@@ -48,10 +48,10 @@ image::https://github.com/MizunagiKB/InputExc/blob/master/doc/res/inputexc_use.p
 
 例えば、TABMATEであればクリップボタンを押すことで、 Red, Blue, Red blink, Blue blinkという四種類のモードを切り替えることができる様になっており、それにあわせた設定を個別に割り当てることができます。
 
-[cols="2,3", options="header"]
+[options="header"]
 .ボタン設定
 |=======
-|ボタン名称
+|名称
 |ゲームパッドのボタン名称。
 
 ^|⇧
