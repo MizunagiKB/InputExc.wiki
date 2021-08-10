@@ -17,16 +17,16 @@ InputExc is an application for sending keyboard information to any application u
 You can manipulate the application from the gamepad by assigning any keyboard shortcut to a button on the gamepad.
 
 
-== 使い方
+== Usage
 
-=== ゲームパッドを認識させる
+=== How to connect the gamepad
 
-InputExcを使うには、まずはじめにBluetooth接続のゲームパッドをMac側に認識させる必要があります。
+To use InputExc, you must first make your Mac aware of the Bluetooth-connected gamepad.
 
-Bluetooth接続の方法については以下のAppleサポートページを参考にしてみてください。
+Please refer to the Following Apple Support Page for information on how to connect to Bluetooth.
 
-- https://support.apple.com/ja-jp/guide/mac-help/blth1004/mac[BluetoothデバイスをMacに接続する]
-- https://support.apple.com/ja-jp/guide/mac-help/blth1008/mac[MacでBluetoothのオン/オフを切り替える]
+* https://support.apple.com/guide/mac-help/connect-a-bluetooth-device-blth1004/mac[Connect a Bluetooth device with your Mac]
+* https://support.apple.com/guide/mac-help/turn-bluetooth-on-or-off-blth1008/mac[Turn Bluetooth on or off on Mac]
 
 === InputExcを起動してアプリとゲームパッドを割り当てる
 
