@@ -5,7 +5,7 @@
 
 toc::[]
 
-[note]
+[NOTE]
 ====
 aasdfadsfdsfsdf
 ====
