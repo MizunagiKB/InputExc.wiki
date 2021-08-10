@@ -1,0 +1,4 @@
+= Manual(s)
+
+* https://github.com/MizunagiKB/InputExc/wiki/usage.ja[日本語]
+* https://github.com/MizunagiKB/InputExc/wiki/usage.en[English]
