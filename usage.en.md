@@ -5,11 +5,6 @@
 
 toc::[]
 
-[NOTE]
-====
-This document is a machine translation.
-====
-
 == About InputExc
 
 InputExc is an application for sending keyboard information to any application using a Bluetooth-connected gamepad.
