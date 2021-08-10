@@ -114,4 +114,4 @@ Once set up, it will be available by pressing the Device Open button and release
 
 If the settings are working correctly, pressing the Save button restores the current settings the next time you start them.
 
-The settings are __~/. It is configure.json__ inputExc/configure.json__.
+The settings are __~/inputExc/configure.json__.
