@@ -1,6 +1,8 @@
+:toc: macro
+
 = InputExc
 
-:toc: macro
+toc::[]
 
 == InputExcについて
 
