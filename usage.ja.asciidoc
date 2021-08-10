@@ -34,7 +34,7 @@ image::https://github.com/MizunagiKB/InputExc/blob/master/doc/res/inputexc_launc
 
 上段のリストから使用するアプリケーションを選択します。
 
-例えば*ArtRage Vitae*をゲームパッドで制御したい場合は、一覧からArtRage Vitaeを選択します。
+例えば *ArtRage Vitae* をゲームパッドで制御したい場合は、一覧からArtRage Vitaeを選択します。
 
 > この一覧は対象となるアプリケーションが起動していないと表示されません。 +
 > もしアプリが起動しているのに一覧にない場合は、Reloadボタンを押してから再度確認してみてください。
