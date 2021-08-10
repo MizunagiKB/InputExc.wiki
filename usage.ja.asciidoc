@@ -1,4 +1,5 @@
 :toc: macro
+:toclevels: 5
 
 = InputExc
 
