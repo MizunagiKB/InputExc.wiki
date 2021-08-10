@@ -1,0 +1,41 @@
+= InputExc
+
+== InputExcについて
+
+InputExcはBluetooth接続されたゲームパッドを使って、任意のアプリケーションにキーボード情報を送信するためのアプリケーションです。
+
+任意のキーボードショートカットをゲームパッドのボタンに割り当てることで、アプリケーションをゲームパッドから操作することができます。
+
+== 使い方
+
+=== ゲームパッドを認識させる
+
+InputExcを使う前に、Bluetooth接続のゲームパッドをMac側に認識させる必要があります。
+
+- https://support.apple.com/ja-jp/guide/mac-help/blth1004/mac[BluetoothデバイスをMacに接続する]
+- https://support.apple.com/ja-jp/guide/mac-help/blth1008/mac[MacでBluetoothのオン/オフを切り替える]
+
+=== InputExcを起動してアプリとゲームパッドを割り当てる
+
+Macにゲームパッドを認識させたら、InputExcを起動します。
+
+InputExcを起動してすぐの状態では、以下の画面の様に何も選択されていない状態になっています。 +
+まずはじめにすることは、InputExcを使用したいアプリケーションと認識させたゲームパッドの選択です。
+
+一蘭からアプリケーションが見つからない場合は、Reloadを押してアプリケーション一覧を更新してみてください。
+
+==== 対応しているゲームパッドについて
+
+現在対応しているゲームパッドは以下のものとなります。
+
+* TABMATE
+* Joy-Con (L)
+* Joy-Con (L)
+* DUALSHOCK 4 Wireless Controller
+* Xbox Wireless Controller
+
+=== 基本画面の説明
+
+起動すると以下の様な画面に切り替わります。
+
+この画面は、動作確認
