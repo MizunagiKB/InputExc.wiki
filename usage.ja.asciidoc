@@ -98,7 +98,7 @@ EnterやEscといった文字以外のキーボード入力の場合は、特別
 * HELP, HOME, PGUP, PGDN
 * LEFT, RIGHT, DOWN, UP
 
-設定が完了したら、Device Openボタンを押すことで利用可能になります。
+設定が完了したら、Device Openボタンを押すことで利用可能になり、Device Closeボタンを押すことで解除されます。
 
 ==== 保存方法と保存場所
 
